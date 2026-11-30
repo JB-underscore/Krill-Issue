@@ -5,8 +5,20 @@
   description: job-description-nct
   playTimeTracker: JobNanotrasenCareerTrainer
   requirements:
-    - !type:RolesRequirement
-      proto: StaffAndMentorOnlyRolesReq
+     - !type:DepartmentTimeRequirement
+      department: Engineering
+      time: 20h # Starlight
+    - !type:DepartmentTimeRequirement
+      department: Medical
+      time: 20h # Starlight
+    - !type:DepartmentTimeRequirement
+      department: Security
+      time: 20h # Starlight
+    - !type:DepartmentTimeRequirement
+      department: Command
+      time: 25h # Starlight
+    #- !type:RolesRequirement
+    #  proto: StaffAndMentorOnlyRolesReq
     - !type:TraitsRequirement
       traits:
         - Iterator
