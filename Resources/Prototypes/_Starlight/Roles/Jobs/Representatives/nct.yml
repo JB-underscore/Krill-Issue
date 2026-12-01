@@ -5,7 +5,7 @@
   description: job-description-nct
   playTimeTracker: JobNanotrasenCareerTrainer
   requirements:
-     - !type:DepartmentTimeRequirement
+    - !type:DepartmentTimeRequirement
       department: Engineering
       time: 20h # Starlight
     - !type:DepartmentTimeRequirement
